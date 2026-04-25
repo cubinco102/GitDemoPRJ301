@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/Html.html to edit this template
+-->
+<html>
+<head>
+    <title>Create Account</title>
+</head>
+<body>
+
+<h2>Create New Account</h2>
+
+<form action="CreateAccountServlet" method="POST">
+
+    Username(6-20): <input type="text" name="username" /> <br/><br/>
+
+    Password(6-30): <input type="password" name="password" /> <br/><br/>
+
+    Confirm: <input type="password" name="confirm" /> <br/><br/>
+
+    Fullname(2-50): <input type="text" name="lastname" /> <br/><br/>
+
+    <button type="submit" name="action" value="Create">Create Account</button>
+
+</form>
+
+<a href="login.html">Back to Login</a>
+
+</body>
+</html>

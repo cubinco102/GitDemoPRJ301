@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Create Account</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+
+<div class="card">
+    <h2>Create New Account</h2>
+
+    <form action="CreateAccountServlet" method="POST">
+
+        <div class="input-group">
+            <label>Username (6-20 characters)</label>
+            <input type="text" name="username" placeholder="Enter username" required/>
+        </div>
+
+        <div class="input-group">
+            <label>Password (6-30 characters)</label>
+            <input type="password" name="password" placeholder="Enter password" required/>
+        </div>
+
+        <div class="input-group">
+            <label>Confirm Password</label>
+            <input type="password" name="confirm" placeholder="Confirm password" required/>
+        </div>
+
+        <div class="input-group">
+            <label>Fullname (2-50 characters)</label>
+            <input type="text" name="lastname" placeholder="Enter your full name" required/>
+        </div>
+
+        <button type="submit" name="action" value="Create" style="margin-top: 10px;">Create Account</button>
+
+    </form>
+
+    <div class="text-center mt-4">
+        <a href="login.html">Back to Login</a>
+    </div>
+</div>
+
+</body>
+</html>
